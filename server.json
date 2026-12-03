@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/uk-carbon-intensity-grid-mcp",
+  "title": "UK Carbon Intensity Grid MCP",
+  "description": "Live UK grid carbon intensity, 48h forecasts, regional DNO data, generation mix, and postcode lookup.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/uk-carbon-intensity-grid-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/uk-carbon-intensity-grid-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://uk-carbon-intensity-grid-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
